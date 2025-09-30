@@ -1,0 +1,48 @@
+{
+  "region": {
+    "state": "Kerala",
+    "district": "Kochi",
+    "totalPopulation": 150,
+    "totalChecked": 120
+  },
+  "symptomClusters": [
+    {
+      "clusterId": "C1",
+      "symptoms": ["Fever", "Cough"],
+      "peopleCount": 15,
+      "reason": "Possible flu outbreak in local migrant workers",
+      "affectedWorkers": [
+        {
+          "healthId": "WKR-2345",
+          "name": "Ramesh Kumar",
+          "age": 32,
+          "localAddress": "MG Road, Kochi",
+          "symptoms": ["Fever", "Cough"]
+        },
+        {
+          "healthId": "WKR-2389",
+          "name": "Suresh Das",
+          "age": 28,
+          "localAddress": "Marine Drive, Kochi",
+          "symptoms": ["Fever"]
+        }
+      ]
+    },
+    {
+      "clusterId": "C2",
+      "symptoms": ["Headache", "Fatigue"],
+      "peopleCount": 8,
+      "reason": "Heat exposure + dehydration observed",
+      "affectedWorkers": [
+        {
+          "healthId": "WKR-2401",
+          "name": "Anil Kumar",
+          "age": 35,
+          "localAddress": "Edapally, Kochi",
+          "symptoms": ["Fatigue"]
+        }
+      ]
+    }
+  ],
+  "mlAnalysisNotes": "Clusters detected using symptom similarity + geographic proximity. Priority follow-up recommended for C1."
+}

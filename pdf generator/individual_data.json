@@ -1,0 +1,32 @@
+{
+  "healthId": "WKR-1987",
+  "name": "Priya Sharma",
+  "age": 45,
+  "gender": "Female",
+  "state": "Maharashtra",
+  "district": "Pune",
+  "localAddress": "456 City Center, Pune",
+  "lastCheckupDate": "2025-09-18",
+  "registeredSchemes": [
+    "Ayushman Bharat Yojana"
+  ],
+  "symptoms": [
+    {
+      "date": "2025-09-15",
+      "symptom": "High fever",
+      "severity": "High",
+      "notes": "Fever started after travel."
+    },
+    {
+      "date": "2025-09-17",
+      "symptom": "Body ache",
+      "severity": "Moderate",
+      "notes": "General discomfort and weakness."
+    }
+  ],
+  "vaccinationStatus": {
+    "COVID-19": "Fully Vaccinated",
+    "Influenza": "Vaccinated"
+  },
+  "doctorNotes": "Patient presented with flu-like symptoms. Advised rest and hydration. No signs of major infection. Patient is a registered member of the 'Ayushman Bharat Yojana' health scheme."
+}
